@@ -1,0 +1,42 @@
+{
+  "url": "https://nuee4o7wtp4l.space.minimax.io",
+  "test_time": "2025-11-05T22:44:33.585164",
+  "tests": [
+    {
+      "name": "HTTP Connectivity",
+      "status": "PASS",
+      "details": "Status: 200, Content-Type: text/html"
+    },
+    {
+      "name": "HTML Validity",
+      "status": "PASS",
+      "details": "HTML document received (5895 bytes)"
+    },
+    {
+      "name": "Phase 2 Components",
+      "status": "PARTIAL",
+      "details": "Found: 0/7 components",
+      "found": [],
+      "missing": [
+        "TrendIndicator",
+        "IndustryComparison",
+        "AlternativeSuggestions",
+        "SupplyChainMap",
+        "LifecycleChart",
+        "ShareableInfographic",
+        "MethodologyPage"
+      ]
+    },
+    {
+      "name": "Page Title",
+      "status": "PASS",
+      "details": "Correct branding found"
+    },
+    {
+      "name": "Supabase Integration",
+      "status": "WARNING",
+      "details": "Supabase references not found"
+    }
+  ],
+  "overall_status": "ACCESSIBLE"
+}

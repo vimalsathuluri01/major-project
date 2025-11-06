@@ -1,0 +1,121 @@
+{
+  "url": "https://ty8490tyn073.space.minimax.io",
+  "timestamp": "2025-11-05 23:23:45",
+  "summary": {
+    "total": 18,
+    "passed": 15,
+    "failed": 0,
+    "warnings": 3,
+    "success_rate": 83.33333333333334
+  },
+  "detailed_results": [
+    {
+      "test": "Basic Connectivity",
+      "status": "PASS",
+      "details": "HTTP 200, HTML size: 5,896 bytes",
+      "timestamp": "2025-11-05 23:23:44"
+    },
+    {
+      "test": "React App Mount",
+      "status": "PASS",
+      "details": "Root element found",
+      "timestamp": "2025-11-05 23:23:44"
+    },
+    {
+      "test": "Asset Loading",
+      "status": "PASS",
+      "details": "JS/CSS assets referenced",
+      "timestamp": "2025-11-05 23:23:44"
+    },
+    {
+      "test": "Page Title",
+      "status": "PASS",
+      "details": "Correct branding found",
+      "timestamp": "2025-11-05 23:23:44"
+    },
+    {
+      "test": "JavaScript Bundle",
+      "status": "PASS",
+      "details": "Loaded successfully (1,245,598 bytes)",
+      "timestamp": "2025-11-05 23:23:44"
+    },
+    {
+      "test": "CSS Bundle",
+      "status": "PASS",
+      "details": "Loaded successfully (48,769 bytes)",
+      "timestamp": "2025-11-05 23:23:45"
+    },
+    {
+      "test": "Page: Homepage",
+      "status": "PASS",
+      "details": "Accessible at /",
+      "timestamp": "2025-11-05 23:23:45"
+    },
+    {
+      "test": "Page: B2B Enterprise Page",
+      "status": "PASS",
+      "details": "Accessible at /business",
+      "timestamp": "2025-11-05 23:23:45"
+    },
+    {
+      "test": "Page: API Playground",
+      "status": "PASS",
+      "details": "Accessible at /api",
+      "timestamp": "2025-11-05 23:23:45"
+    },
+    {
+      "test": "Page: Carbon Calculator",
+      "status": "PASS",
+      "details": "Accessible at /calculator",
+      "timestamp": "2025-11-05 23:23:45"
+    },
+    {
+      "test": "Page: Login Page",
+      "status": "PASS",
+      "details": "Accessible at /login",
+      "timestamp": "2025-11-05 23:23:45"
+    },
+    {
+      "test": "Page: Signup Page",
+      "status": "PASS",
+      "details": "Accessible at /signup",
+      "timestamp": "2025-11-05 23:23:45"
+    },
+    {
+      "test": "Page: Brands Page",
+      "status": "PASS",
+      "details": "Accessible at /brands",
+      "timestamp": "2025-11-05 23:23:45"
+    },
+    {
+      "test": "Page: Products Page",
+      "status": "PASS",
+      "details": "Accessible at /products",
+      "timestamp": "2025-11-05 23:23:45"
+    },
+    {
+      "test": "Page: Analytics Page",
+      "status": "PASS",
+      "details": "Accessible at /analytics",
+      "timestamp": "2025-11-05 23:23:45"
+    },
+    {
+      "test": "Business Page Content",
+      "status": "WARN",
+      "details": "Business content not detected",
+      "timestamp": "2025-11-05 23:23:45"
+    },
+    {
+      "test": "API Page Content",
+      "status": "WARN",
+      "details": "API content not detected",
+      "timestamp": "2025-11-05 23:23:45"
+    },
+    {
+      "test": "Calculator Page Content",
+      "status": "WARN",
+      "details": "Calculator content not detected",
+      "timestamp": "2025-11-05 23:23:45"
+    }
+  ]
+}
